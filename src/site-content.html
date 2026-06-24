@@ -1,0 +1,335 @@
+
+
+  <nav id="nav" style="position:fixed; top:0; left:0; right:0; z-index:100; display:flex; align-items:center; justify-content:space-between; padding:18px 41px; border-bottom:1px solid var(--boc-line); background:transparent; transition:background .3s ease;">
+    <a href="#intro" data-reveal style="font-weight:600; font-size:15px; letter-spacing:.01em; color:var(--boc-fg); text-decoration:none;">Bocaue Devs</a>
+    <div style="display:flex; align-items:center; gap:24px;">
+      <a href="#work" data-reveal data-delay="60" class="bocnav" style="font-size:12px; letter-spacing:.06em; color:var(--boc-fg); text-decoration:none; display:none;">WORK</a>
+      <a href="#team" data-reveal data-delay="120" style="font-size:12px; letter-spacing:.06em; color:var(--boc-fg); text-decoration:none;">TEAM</a>
+      <a href="#about" data-reveal data-delay="180" style="font-size:12px; letter-spacing:.06em; color:var(--boc-fg); text-decoration:none;">ABOUT</a>
+      <a href="#contact" data-reveal data-delay="240" style="font-size:12px; letter-spacing:.06em; color:var(--boc-fg); text-decoration:none;">CONTACT</a>
+      <button id="themeToggle" type="button" aria-label="Toggle light or dark mode" title="Toggle light / dark" class="boc-toggle"><span class="boc-toggle-knob"></span></button>
+      <a href="#contact" data-reveal data-delay="300" class="nav-cta" style="font-size:13px; color:var(--boc-fg); text-decoration:none; border:1px solid var(--boc-fg); border-radius:22.5px; padding:8px 18px;">Hire us</a>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section id="intro" style="position:relative; min-height:100vh; display:flex; flex-direction:column; justify-content:center; padding:140px 41px 90px; overflow:hidden; scroll-margin-top:80px;">
+
+    <div style="position:relative; z-index:1; display:flex; flex-direction:column; gap:34px;">
+      <div data-reveal style="font-size:12px; letter-spacing:.09em; color:var(--boc-muted);">STUDENT-LED DEVELOPMENT STUDIO &middot; BOCAUE, PH</div>
+      <h1 data-reveal style="margin:0; font-weight:600; font-size:clamp(44px,8.4vw,112px); line-height:.9; letter-spacing:-0.01em; max-width:15ch;">We build software people actually use.</h1>
+      <div style="display:flex; justify-content:flex-end;">
+        <p data-reveal data-delay="120" style="margin:0; max-width:46ch; font-size:18px; line-height:1.55; text-align:right;">Bocaue Devs is a two-person studio of full-stack developers turning rough ideas into fast, reliable web products &mdash; from food ordering to booking systems to learning platforms.</p>
+      </div>
+      <div data-reveal data-delay="200" style="display:flex; gap:14px; flex-wrap:wrap;">
+        <a href="#contact" class="btn-fill" style="display:inline-flex; align-items:center; background:var(--boc-fill); color:var(--boc-fg); border-radius:36px; padding:15px 30px; font-size:14px; text-decoration:none;">Start a project</a>
+        <a href="#work" class="btn-line" style="display:inline-flex; align-items:center; border:1px solid var(--boc-fg); color:var(--boc-fg); border-radius:36px; padding:14px 28px; font-size:14px; text-decoration:none;">View projects</a>
+      </div>
+    </div>
+
+    <div style="position:absolute; right:16px; top:50%; transform:translateY(-50%) rotate(90deg); transform-origin:right center; font-size:10px; letter-spacing:.22em; color:var(--boc-muted); white-space:nowrap;">BOCAUE&mdash;DEVS / 01</div>
+
+    <div id="scrollPrompt" style="position:absolute; bottom:34px; left:50%; transform:translateX(-50%); display:flex; flex-direction:column; align-items:center; gap:12px; transition:opacity .3s ease;">
+      <div style="font-size:10px; letter-spacing:.22em; color:var(--boc-fg);">SCROLL TO CONTINUE</div>
+      <div style="width:9px; height:9px; border-right:1px solid var(--boc-fg); border-bottom:1px solid var(--boc-fg); transform:rotate(45deg); animation:bocBob 1.8s ease-in-out infinite;"></div>
+    </div>
+  </section>
+
+  
+  <div class="boc-rest" style="position:relative; background:var(--boc-bg);">
+<!-- ============ METRICS ============ -->
+  <section style="padding:120px 41px; border-top:1px dashed var(--boc-line); scroll-margin-top:80px;">
+    <div data-reveal style="display:flex; justify-content:space-between; align-items:flex-end; gap:24px; margin-bottom:68px; flex-wrap:wrap;">
+      <div>
+        <div style="font-size:12px; letter-spacing:.08em; color:var(--boc-muted);">(01) &mdash; BY THE NUMBERS</div>
+        <h2 style="margin:14px 0 0; font-weight:500; font-size:clamp(28px,4.4vw,51px); line-height:1; max-width:16ch;">Proof in what we ship.</h2>
+      </div>
+      <a href="#work" class="btn-line" style="display:inline-flex; align-items:center; border:1px solid var(--boc-fg); color:var(--boc-fg); border-radius:22.5px; padding:11px 22px; font-size:13px; text-decoration:none;">View projects</a>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:0;">
+      <div data-reveal style="padding:0 24px 0 24px; border-left:1px dashed var(--boc-line);">
+        <div data-count style="font-weight:600; font-size:clamp(46px,6vw,84px); line-height:1; font-variant-numeric:tabular-nums;">24</div>
+        <div style="margin-top:16px; font-size:14px;">Projects Completed</div>
+      </div>
+      <div data-reveal data-delay="90" style="padding:0 24px; border-left:1px dashed var(--boc-line);">
+        <div data-count style="font-weight:600; font-size:clamp(46px,6vw,84px); line-height:1; font-variant-numeric:tabular-nums;">3</div>
+        <div style="margin-top:16px; font-size:14px;">Active Projects</div>
+      </div>
+      <div data-reveal data-delay="180" style="padding:0 24px; border-left:1px dashed var(--boc-line);">
+        <div data-count style="font-weight:600; font-size:clamp(46px,6vw,84px); line-height:1; font-variant-numeric:tabular-nums;">18</div>
+        <div style="margin-top:16px; font-size:14px;">Technologies Used</div>
+      </div>
+      <div data-reveal data-delay="270" style="padding:0 24px; border-left:1px dashed var(--boc-line);">
+        <div data-count style="font-weight:600; font-size:clamp(46px,6vw,84px); line-height:1; font-variant-numeric:tabular-nums;">6</div>
+        <div style="margin-top:16px; font-size:14px;">Years Combined Experience</div>
+      </div>
+    </div>
+    <div style="margin-top:24px; font-size:11px; color:var(--boc-muted);">Placeholder figures &mdash; replace with your real numbers.</div>
+  </section>
+
+  <!-- ============ ABOUT / CREDENTIALS ============ -->
+  <section id="about" style="padding:120px 41px; border-top:1px dashed var(--boc-line); scroll-margin-top:80px;">
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:68px; align-items:start;">
+      <div data-reveal>
+        <div style="font-size:12px; letter-spacing:.08em; color:var(--boc-muted);">(02) &mdash; WHO WE ARE</div>
+        <h2 style="margin:14px 0 0; font-weight:500; font-size:clamp(28px,4vw,51px); line-height:1; max-width:14ch;">Students by title, builders by practice.</h2>
+        <p style="margin:31px 0 0; max-width:46ch; font-size:18px; line-height:1.55;">We are Computer Science students who ship production software for real people. We treat every brief like a craft object &mdash; lit from within, finished on every edge.</p>
+      </div>
+      <div data-reveal data-delay="120">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:18px; padding:24px 0; border-top:1px dashed var(--boc-line);">
+          <span style="font-size:clamp(18px,2vw,24px);">Computer Science Students</span>
+          <span style="font-size:13px; color:var(--boc-muted); text-align:right;">Active</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:18px; padding:24px 0; border-top:1px dashed var(--boc-line);">
+          <span style="font-size:clamp(18px,2vw,24px);">Full-Stack Developers</span>
+          <span style="font-size:13px; color:var(--boc-muted); text-align:right;">Front to back</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:18px; padding:24px 0; border-top:1px dashed var(--boc-line);">
+          <span style="font-size:clamp(18px,2vw,24px);">Technologies Mastered</span>
+          <span style="font-size:13px; color:var(--boc-muted); text-align:right;">12+ tools</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:18px; padding:24px 0; border-top:1px dashed var(--boc-line);">
+          <span style="font-size:clamp(18px,2vw,24px);">Certifications</span>
+          <span style="font-size:13px; color:var(--boc-muted); text-align:right;">In progress</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:18px; padding:24px 0; border-top:1px dashed var(--boc-line); border-bottom:1px dashed var(--boc-line);">
+          <span style="font-size:clamp(18px,2vw,24px);">Relevant Achievements</span>
+          <span style="font-size:13px; color:var(--boc-muted); text-align:right;">Coming soon</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section id="work" style="padding:120px 41px; border-top:1px dashed var(--boc-line); scroll-margin-top:80px;">
+    <div data-reveal style="display:flex; justify-content:space-between; align-items:flex-end; gap:24px; margin-bottom:80px; flex-wrap:wrap;">
+      <div>
+        <div style="font-size:12px; letter-spacing:.08em; color:var(--boc-muted);">(03) &mdash; SELECTED WORK</div>
+        <h2 style="margin:14px 0 0; font-weight:500; font-size:clamp(28px,4.4vw,51px); line-height:1; max-width:14ch;">Things we&rsquo;ve built.</h2>
+      </div>
+      <a href="#contact" class="btn-line" style="display:inline-flex; align-items:center; border:1px solid var(--boc-fg); color:var(--boc-fg); border-radius:22.5px; padding:11px 22px; font-size:13px; text-decoration:none;">Start a project</a>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:0;">
+      <article data-reveal style="display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:41px; align-items:center; padding:68px 0; border-top:1px dashed var(--boc-line);">
+        <div style="aspect-ratio:16/10; background-image:repeating-linear-gradient(45deg,var(--boc-shot-a) 0 13px,var(--boc-shot-b) 13px 26px); border:1px solid var(--boc-line); display:flex; align-items:center; justify-content:center; font-family:ui-monospace,Menlo,monospace; font-size:12px; color:var(--boc-muted);">[ project shot &middot; poodfanda ]</div>
+        <div>
+          <div style="display:flex; align-items:baseline; gap:14px;"><span style="font-size:13px; color:var(--boc-muted);">01</span><h3 style="margin:0; font-weight:500; font-size:clamp(24px,3.4vw,41px); line-height:1;">Poodfanda</h3></div>
+          <p style="margin:18px 0 0; max-width:42ch; font-size:16px; line-height:1.55;">A dopamine-inducing food ordering website &mdash; punchy, fast, and built to make hungry people tap &ldquo;order&rdquo; without thinking twice.</p>
+          <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:24px;">
+            <span style="font-size:12px; color:var(--boc-fg); border:1px solid var(--boc-line); border-radius:36px; padding:6px 14px;">Food &amp; Commerce</span>
+            <span style="font-size:12px; color:var(--boc-fg); border:1px solid var(--boc-line); border-radius:36px; padding:6px 14px;">Web App</span>
+          </div>
+          <a href="#contact" class="accent-underline" style="display:inline-block; margin-top:28px; color:var(--boc-fg); font-size:14px; text-decoration:none; padding-bottom:2px;">View case &rarr;</a>
+        </div>
+      </article>
+
+      <article data-reveal style="display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:41px; align-items:center; padding:68px 0; border-top:1px dashed var(--boc-line);">
+        <div style="order:2; aspect-ratio:16/10; background-image:repeating-linear-gradient(-45deg,var(--boc-shot-a) 0 13px,var(--boc-shot-b) 13px 26px); border:1px solid var(--boc-line); display:flex; align-items:center; justify-content:center; font-family:ui-monospace,Menlo,monospace; font-size:12px; color:var(--boc-muted);">[ project shot &middot; sciquest ]</div>
+        <div style="order:1;">
+          <div style="display:flex; align-items:baseline; gap:14px;"><span style="font-size:13px; color:var(--boc-muted);">02</span><h3 style="margin:0; font-weight:500; font-size:clamp(24px,3.4vw,41px); line-height:1;">SciQuest</h3></div>
+          <p style="margin:18px 0 0; max-width:42ch; font-size:16px; line-height:1.55;">An interactive, gamified Grade 7 science website that turns the curriculum into quests &mdash; learning that rewards curiosity with progress.</p>
+          <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:24px;">
+            <span style="font-size:12px; color:var(--boc-fg); border:1px solid var(--boc-line); border-radius:36px; padding:6px 14px;">EdTech</span>
+            <span style="font-size:12px; color:var(--boc-fg); border:1px solid var(--boc-line); border-radius:36px; padding:6px 14px;">Gamification</span>
+          </div>
+          <a href="#contact" class="accent-underline" style="display:inline-block; margin-top:28px; color:var(--boc-fg); font-size:14px; text-decoration:none; padding-bottom:2px;">View case &rarr;</a>
+        </div>
+      </article>
+
+      <article data-reveal style="display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:41px; align-items:center; padding:68px 0; border-top:1px dashed var(--boc-line); border-bottom:1px dashed var(--boc-line);">
+        <div style="aspect-ratio:16/10; background-image:repeating-linear-gradient(45deg,var(--boc-shot-a) 0 13px,var(--boc-shot-b) 13px 26px); border:1px solid var(--boc-line); display:flex; align-items:center; justify-content:center; font-family:ui-monospace,Menlo,monospace; font-size:12px; color:var(--boc-muted);">[ project shot &middot; guapitos ]</div>
+        <div>
+          <div style="display:flex; align-items:baseline; gap:14px;"><span style="font-size:13px; color:var(--boc-muted);">03</span><h3 style="margin:0; font-weight:500; font-size:clamp(24px,3.4vw,41px); line-height:1;">Guapitos Barbershop</h3></div>
+          <p style="margin:18px 0 0; max-width:42ch; font-size:16px; line-height:1.55;">An appointment system for Guapitos Barbershop &mdash; bookings, schedules, and confirmations handled so the chairs stay full and the line stays short.</p>
+          <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:24px;">
+            <span style="font-size:12px; color:var(--boc-fg); border:1px solid var(--boc-line); border-radius:36px; padding:6px 14px;">Booking System</span>
+            <span style="font-size:12px; color:var(--boc-fg); border:1px solid var(--boc-line); border-radius:36px; padding:6px 14px;">Local Business</span>
+          </div>
+          <a href="#contact" class="accent-underline" style="display:inline-block; margin-top:28px; color:var(--boc-fg); font-size:14px; text-decoration:none; padding-bottom:2px;">View case &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ TEAM ============ -->
+  <section id="team" style="padding:120px 41px; border-top:1px dashed var(--boc-line); scroll-margin-top:80px;">
+    <div data-reveal style="margin-bottom:68px;">
+      <div style="font-size:12px; letter-spacing:.08em; color:var(--boc-muted);">(04) &mdash; THE TEAM</div>
+      <h2 style="margin:14px 0 0; font-weight:500; font-size:clamp(28px,4.4vw,51px); line-height:1; max-width:16ch;">Two developers, end to end.</h2>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:41px;">
+      <div data-reveal style="border-top:1px dashed var(--boc-line); padding-top:31px;">
+        <div style="aspect-ratio:4/5; max-width:360px; background-image:repeating-linear-gradient(45deg,var(--boc-shot-a) 0 13px,var(--boc-shot-b) 13px 26px); border:1px solid var(--boc-line); display:flex; align-items:flex-end; padding:18px; font-family:ui-monospace,Menlo,monospace; font-size:11px; color:var(--boc-muted);">[ portrait &middot; miguel ]</div>
+        <h3 style="margin:24px 0 0; font-weight:500; font-size:24px;">Miguel Porciuncula</h3>
+        <div style="margin-top:6px; font-size:14px; color:var(--boc-muted);">Full-Stack Developer</div>
+      </div>
+      <div data-reveal data-delay="120" style="border-top:1px dashed var(--boc-line); padding-top:31px;">
+        <div style="aspect-ratio:4/5; max-width:360px; background-image:repeating-linear-gradient(45deg,var(--boc-shot-a) 0 13px,var(--boc-shot-b) 13px 26px); border:1px solid var(--boc-line); display:flex; align-items:flex-end; padding:18px; font-family:ui-monospace,Menlo,monospace; font-size:11px; color:var(--boc-muted);">[ portrait &middot; mark ]</div>
+        <h3 style="margin:24px 0 0; font-weight:500; font-size:24px;">Mark Dumayag</h3>
+        <div style="margin-top:6px; font-size:14px; color:var(--boc-muted);">Full-Stack Developer</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TECHNOLOGIES ============ -->
+  <section style="padding:120px 41px; border-top:1px dashed var(--boc-line);">
+    <div data-reveal style="display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:68px; align-items:start;">
+      <div>
+        <div style="font-size:12px; letter-spacing:.08em; color:var(--boc-muted);">(05) &mdash; STACK</div>
+        <h2 style="margin:14px 0 0; font-weight:500; font-size:clamp(28px,4vw,51px); line-height:1; max-width:14ch;">Technologies we actually use.</h2>
+        <div style="margin-top:18px; font-size:11px; color:var(--boc-muted);">Placeholder stack &mdash; tell us yours and we&rsquo;ll swap it in.</div>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:10px;">
+        <span style="font-size:14px; border:1px solid var(--boc-fg); border-radius:36px; padding:9px 18px;">React</span>
+        <span style="font-size:14px; border:1px solid var(--boc-fg); border-radius:36px; padding:9px 18px;">Next.js</span>
+        <span style="font-size:14px; border:1px solid var(--boc-fg); border-radius:36px; padding:9px 18px;">TypeScript</span>
+        <span style="font-size:14px; border:1px solid var(--boc-fg); border-radius:36px; padding:9px 18px;">Node.js</span>
+        <span style="font-size:14px; border:1px solid var(--boc-fg); border-radius:36px; padding:9px 18px;">Tailwind CSS</span>
+        <span style="font-size:14px; border:1px solid var(--boc-fg); border-radius:36px; padding:9px 18px;">PostgreSQL</span>
+        <span style="font-size:14px; border:1px solid var(--boc-fg); border-radius:36px; padding:9px 18px;">Python</span>
+        <span style="font-size:14px; border:1px solid var(--boc-fg); border-radius:36px; padding:9px 18px;">Supabase</span>
+        <span style="font-size:14px; border:1px solid var(--boc-fg); border-radius:36px; padding:9px 18px;">Figma</span>
+        <span style="font-size:14px; border:1px solid var(--boc-fg); border-radius:36px; padding:9px 18px;">Framer Motion</span>
+        <span style="font-size:14px; border:1px solid var(--boc-fg); border-radius:36px; padding:9px 18px;">Git</span>
+        <span style="font-size:14px; border:1px solid var(--boc-fg); border-radius:36px; padding:9px 18px;">Vercel</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SOCIAL PROOF ============ -->
+  <section style="padding:120px 41px; border-top:1px dashed var(--boc-line);">
+    <div data-reveal style="margin-bottom:68px;">
+      <div style="font-size:12px; letter-spacing:.08em; color:var(--boc-muted);">(06) &mdash; SOCIAL PROOF</div>
+      <h2 style="margin:14px 0 0; font-weight:500; font-size:clamp(28px,4.4vw,51px); line-height:1; max-width:18ch;">Trust, reserved for the people we earn it from.</h2>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px;">
+      <div data-reveal style="border:1px dashed var(--boc-line); border-radius:12px; padding:31px; min-height:180px; display:flex; flex-direction:column; justify-content:space-between;">
+        <div style="font-size:18px;">Client Reviews</div>
+        <div style="font-size:12px; color:var(--boc-muted);">Space reserved &mdash; first reviews coming soon.</div>
+      </div>
+      <div data-reveal data-delay="80" style="border:1px dashed var(--boc-line); border-radius:12px; padding:31px; min-height:180px; display:flex; flex-direction:column; justify-content:space-between;">
+        <div style="font-size:18px;">Partner Organizations</div>
+        <div style="font-size:12px; color:var(--boc-muted);">Space reserved &mdash; partners coming soon.</div>
+      </div>
+      <div data-reveal data-delay="160" style="border:1px dashed var(--boc-line); border-radius:12px; padding:31px; min-height:180px; display:flex; flex-direction:column; justify-content:space-between;">
+        <div style="font-size:18px;">Schools</div>
+        <div style="font-size:12px; color:var(--boc-muted);">Space reserved &mdash; SciQuest pilots in progress.</div>
+      </div>
+      <div data-reveal data-delay="240" style="border:1px dashed var(--boc-line); border-radius:12px; padding:31px; min-height:180px; display:flex; flex-direction:column; justify-content:space-between;">
+        <div style="font-size:18px;">Businesses</div>
+        <div style="font-size:12px; color:var(--boc-muted);">Space reserved &mdash; local businesses welcome.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA BAND ============ -->
+  <section style="padding:140px 41px; border-top:1px dashed var(--boc-line); text-align:center; display:flex; flex-direction:column; align-items:center; gap:34px;">
+    <h2 data-reveal style="margin:0; font-weight:600; font-size:clamp(36px,7vw,90px); line-height:.92; max-width:14ch;">Have something in mind?</h2>
+    <a data-reveal data-delay="120" href="#contact" class="btn-fill" style="display:inline-flex; align-items:center; background:var(--boc-fill); color:var(--boc-fg); border-radius:36px; padding:16px 34px; font-size:15px; text-decoration:none;">Hire us</a>
+  </section>
+
+  <!-- ============ CONTACT / INQUIRY ============ -->
+  <section id="contact" style="padding:120px 41px; border-top:1px dashed var(--boc-line); scroll-margin-top:80px;">
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:68px; align-items:start;">
+      <div data-reveal>
+        <div style="font-size:12px; letter-spacing:.08em; color:var(--boc-muted);">(07) &mdash; PROJECT INQUIRY</div>
+        <h2 style="margin:14px 0 0; font-weight:500; font-size:clamp(28px,4.4vw,51px); line-height:1; max-width:12ch;">Tell us what you&rsquo;re building.</h2>
+        <p style="margin:31px 0 0; max-width:40ch; font-size:16px; line-height:1.55;">A few details and we&rsquo;ll reply with next steps. The more you share, the sharper our first response.</p>
+        <div style="margin-top:41px; display:flex; flex-direction:column; gap:12px; font-size:14px;">
+          <div style="color:var(--boc-muted);">Email</div>
+          <div>hello@bocauedevs.com</div>
+          <div style="color:var(--boc-muted); margin-top:14px;">Based in</div>
+          <div>Bocaue, Bulacan &middot; Philippines</div>
+          <div style="color:var(--boc-muted); margin-top:14px;">Find us</div>
+          <div style="display:flex; gap:18px;">
+            <a href="#contact" class="accent-underline" style="color:var(--boc-fg); text-decoration:none; padding-bottom:2px;">GitHub</a>
+            <a href="#contact" class="accent-underline" style="color:var(--boc-fg); text-decoration:none; padding-bottom:2px;">LinkedIn</a>
+            <a href="#contact" class="accent-underline" style="color:var(--boc-fg); text-decoration:none; padding-bottom:2px;">Facebook</a>
+          </div>
+          <div style="font-size:11px; color:var(--boc-muted); margin-top:8px;">Placeholder contact details &mdash; edit to your real ones.</div>
+        </div>
+      </div>
+
+      <div data-reveal data-delay="120">
+        <div id="contactSuccess" style="display:none; border:1px solid var(--boc-fg); border-radius:12px; padding:41px; flex-direction:column; gap:18px;">
+          <div style="font-weight:500; font-size:24px;">Thanks &mdash; message sent.</div>
+          <p style="margin:0; font-size:15px; line-height:1.55; color:var(--boc-fg);">We&rsquo;ll get back to you at the email you provided. Expect a reply within a couple of days.</p>
+          <button type="button" id="resetForm" style="align-self:flex-start; background:transparent; color:var(--boc-fg); border:none; border-bottom:1px solid var(--boc-fg); padding:0 0 2px; font-size:14px; cursor:pointer;">Send another &rarr;</button>
+        </div>
+        <form id="contactForm" style="display:flex; flex-direction:column; gap:31px;">
+          <label style="display:flex; flex-direction:column; gap:9px;">
+            <span style="font-size:12px; letter-spacing:.04em; color:var(--boc-muted);">NAME *</span>
+            <input required type="text" placeholder="Your full name" style="background:transparent; color:var(--boc-fg); border:none; border-bottom:1px solid var(--boc-fg); border-radius:0; padding:6px 2px; font-size:15px; outline:none;">
+          </label>
+          <label style="display:flex; flex-direction:column; gap:9px;">
+            <span style="font-size:12px; letter-spacing:.04em; color:var(--boc-muted);">EMAIL *</span>
+            <input required type="email" placeholder="you@email.com" style="background:transparent; color:var(--boc-fg); border:none; border-bottom:1px solid var(--boc-fg); border-radius:0; padding:6px 2px; font-size:15px; outline:none;">
+          </label>
+          <label style="display:flex; flex-direction:column; gap:9px;">
+            <span style="font-size:12px; letter-spacing:.04em; color:var(--boc-muted);">ORGANIZATION / BUSINESS</span>
+            <input type="text" placeholder="Company, school, or yourself" style="background:transparent; color:var(--boc-fg); border:none; border-bottom:1px solid var(--boc-fg); border-radius:0; padding:6px 2px; font-size:15px; outline:none;">
+          </label>
+          <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:31px;">
+            <label style="display:flex; flex-direction:column; gap:9px;">
+              <span style="font-size:12px; letter-spacing:.04em; color:var(--boc-muted);">BUDGET</span>
+              <select style="background:transparent; color:var(--boc-fg); border:none; border-bottom:1px solid var(--boc-fg); border-radius:0; padding:6px 2px; font-size:15px; outline:none;">
+                <option>Not sure yet</option>
+                <option>Under &#8369;20k</option>
+                <option>&#8369;20k &ndash; &#8369;50k</option>
+                <option>&#8369;50k &ndash; &#8369;100k</option>
+                <option>&#8369;100k+</option>
+              </select>
+            </label>
+            <label style="display:flex; flex-direction:column; gap:9px;">
+              <span style="font-size:12px; letter-spacing:.04em; color:var(--boc-muted);">TIMELINE</span>
+              <select style="background:transparent; color:var(--boc-fg); border:none; border-bottom:1px solid var(--boc-fg); border-radius:0; padding:6px 2px; font-size:15px; outline:none;">
+                <option>Flexible</option>
+                <option>ASAP</option>
+                <option>1 &ndash; 2 months</option>
+                <option>3 &ndash; 6 months</option>
+                <option>Just exploring</option>
+              </select>
+            </label>
+          </div>
+          <label style="display:flex; flex-direction:column; gap:9px;">
+            <span style="font-size:12px; letter-spacing:.04em; color:var(--boc-muted);">PREFERRED CONTACT METHOD</span>
+            <select style="background:transparent; color:var(--boc-fg); border:none; border-bottom:1px solid var(--boc-fg); border-radius:0; padding:6px 2px; font-size:15px; outline:none;">
+              <option>Email</option>
+              <option>Phone call</option>
+              <option>Messenger</option>
+              <option>LinkedIn</option>
+            </select>
+          </label>
+          <label style="display:flex; flex-direction:column; gap:9px;">
+            <span style="font-size:12px; letter-spacing:.04em; color:var(--boc-muted);">PROJECT DESCRIPTION *</span>
+            <textarea required rows="4" placeholder="What are you trying to build, and for whom?" style="background:transparent; color:var(--boc-fg); border:none; border-bottom:1px solid var(--boc-fg); border-radius:0; padding:6px 2px; font-size:15px; outline:none; resize:vertical; font-family:inherit;"></textarea>
+          </label>
+          <button type="submit" class="btn-fill" style="align-self:flex-start; background:var(--boc-fill); color:var(--boc-fg); border:none; border-radius:36px; padding:15px 32px; font-size:14px; cursor:pointer;">Send inquiry</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer style="padding:68px 41px 45px; border-top:1px dashed var(--boc-line);">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:31px; flex-wrap:wrap;">
+      <div>
+        <div style="font-weight:600; font-size:24px;">Bocaue Devs</div>
+        <a href="https://bocauedevs.com" style="display:inline-block; margin-top:10px; font-size:14px; color:var(--boc-muted); text-decoration:none;">bocauedevs.com</a>
+      </div>
+      <div style="display:flex; gap:24px; flex-wrap:wrap;">
+        <a href="#work" style="font-size:12px; letter-spacing:.06em; color:var(--boc-fg); text-decoration:none;">WORK</a>
+        <a href="#team" style="font-size:12px; letter-spacing:.06em; color:var(--boc-fg); text-decoration:none;">TEAM</a>
+        <a href="#about" style="font-size:12px; letter-spacing:.06em; color:var(--boc-fg); text-decoration:none;">ABOUT</a>
+        <a href="#contact" style="font-size:12px; letter-spacing:.06em; color:var(--boc-fg); text-decoration:none;">CONTACT</a>
+      </div>
+    </div>
+    <div style="margin-top:45px; padding-top:24px; border-top:1px dashed var(--boc-line); display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap; font-size:11px; color:var(--boc-muted);">
+      <span>&copy; Bocaue Devs. All Rights Reserved.</span>
+      <span>Designed &amp; built in Bocaue, PH</span>
+    </div>
+  </footer>
+
+
+  </div>

@@ -1,0 +1,169 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --radius: 0.625rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+}
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+}
+
+/* ---- Bocaue Devs theme palette (flipped by the .light class on <html>) ---- */
+:root {
+  --boc-bg: #100904;
+  --boc-fg: #ffedd7;
+  --boc-muted: #6c5f51;
+  --boc-line: #40372e;
+  --boc-fill: #382416;
+  --boc-shot-a: #1b1208;
+  --boc-shot-b: #140c05;
+  --boc-accent: #dc5000;
+  --boc-toggle-track: #2a2018;
+  --boc-toggle-knob: #f3e7d5;
+}
+:root.light {
+  --boc-bg: #f4ece0;
+  --boc-fg: #2a1d10;
+  --boc-muted: #8a7a66;
+  --boc-line: #cdbfab;
+  --boc-fill: #e7d8c2;
+  --boc-shot-a: #e2d4c0;
+  --boc-shot-b: #ece0cf;
+  --boc-toggle-track: #d9ccbb;
+  --boc-toggle-knob: #2a1d10;
+}
+
+/* ---- Bocaue Devs site base (overrides the default shadcn body theme) ---- */
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: var(--boc-bg);
+  color: var(--boc-fg);
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  transition: background-color .45s ease, color .45s ease;
+}
+::selection { background: var(--boc-fill); color: var(--boc-fg); }
+::placeholder { color: var(--boc-fg); opacity: 0.4; }
+input, select, textarea, button { font-family: inherit; }
+select option { background: var(--boc-bg); color: var(--boc-fg); }
+
+/* Smoothly cross-fade every themed surface when the palette flips. Elements with
+   their own inline transition keep it (inline wins) — that's fine. */
+.boc-root, .boc-root * {
+  transition: background-color .45s ease, color .45s ease, border-color .45s ease, fill .45s ease;
+}
+
+/* ---- iOS-style light/dark toggle in the nav ---- */
+.boc-toggle {
+  position: relative;
+  width: 52px;
+  height: 28px;
+  flex: none;
+  padding: 0;
+  border: 1px solid var(--boc-line);
+  border-radius: 999px;
+  background: var(--boc-toggle-track);
+  cursor: pointer;
+  transition: background-color .45s ease, border-color .45s ease;
+}
+.boc-toggle-knob {
+  position: absolute;
+  top: 50%;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--boc-toggle-knob);
+  transform: translate(24px, -50%);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .35);
+  transition: transform .45s cubic-bezier(.4, 0, .2, 1), background-color .45s ease;
+}
+.light .boc-toggle-knob { transform: translate(0, -50%); }
+
+@keyframes bocScan { 0% { transform: translateY(0); } 100% { transform: translateY(100%); } }
+@keyframes bocBob { 0%,100% { transform: translateY(0); opacity:.9; } 50% { transform: translateY(7px); opacity:.45; } }
+@keyframes bocFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+
+/* hover behaviours ported from the design's style-hover attributes */
+.btn-line { transition: border-color .3s ease, color .3s ease; }
+.btn-line:hover { border-color: var(--boc-accent); color: var(--boc-accent); }
+.btn-fill { transition: opacity .25s ease; }
+.btn-fill:hover { opacity: .8; }
+.nav-cta { transition: border-color .3s ease, color .3s ease; }
+.nav-cta:hover { border-color: var(--boc-accent); color: var(--boc-accent); }
+.accent-underline { border-bottom: 1px solid var(--boc-accent); }
+
+@media (min-width: 720px) { .bocnav { display: inline !important; } }
